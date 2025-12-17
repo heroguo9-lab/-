@@ -1,0 +1,5 @@
+{
+  "name": "雨：沉浸式粒子系统",
+  "description": "A high-performance, aesthetically pleasing rain simulation where light drops shatter upon impact. Features depth-of-field effects, dynamic obstacles, and customizable neon physics.",
+  "requestFramePermissions": []
+}
